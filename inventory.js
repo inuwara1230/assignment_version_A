@@ -1,6 +1,5 @@
-let inventory = []; 
+let inventory = [];
 
-        
     async function loadData() {
         try {
             const response = await fetch('/api/inventory');
@@ -10,7 +9,6 @@ let inventory = [];
             console.error("Failed to load database:", error);
         }
     }
-    
     function renderTable() {
         const tbody = document.getElementById('inventoryBody');
         tbody.innerHTML = ''; 
@@ -44,7 +42,7 @@ let inventory = [];
         } else {
             
             inventory[editIndex] = newItem;
-            document.getElementById('submitBtn').innerText = "Add to List";
+            document.getElementById('submitBtn').innerText = "Add";
             document.getElementById('editIndex').value = "";
         }
         this.reset(); 

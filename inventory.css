@@ -1,7 +1,7 @@
 
 body {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-    background-color: #ffffff; 
+    background-color: #fffefe; 
     margin: 0;
     padding: 0;
     color: #1a1a1a;
@@ -22,7 +22,7 @@ body {
     justify-content: space-between;
     align-items: center;
     padding-bottom: 20px;
-    border-bottom: 1px solid #e5e7eb;
+    border-bottom: 1px solid #bcbdbe;
 }
 
 .header h2 {
@@ -45,7 +45,7 @@ form {
 input {
     padding: 10px 14px;
     border: 1px solid #d1d5db;
-    border-radius: 6px;
+    border-radius: 0px;
     font-size: 14px;
     flex: 1;
     outline: none;
@@ -63,7 +63,7 @@ input:focus {
     flex: 1;                
     overflow-y: auto;      
     border: 1px solid #e5e7eb;
-    border-radius: 6px;
+    border-radius: 0px;
     margin-bottom: 24px;
 }
 
@@ -77,8 +77,8 @@ table {
 th {
     position: sticky;
     top: 0;
-    background-color: #f3f4f6;
-    color: #374151;
+    background-color: #c8cbd0;
+    color: #0e1115;
     font-weight: 600;
     padding: 14px;
     text-align: left;
@@ -89,7 +89,7 @@ th {
 td {
     padding: 14px;
     border-bottom: 1px solid #f3f4f6;
-    color: #4b5563;
+    color: #000000;
 }
 
 tr:hover td {
@@ -101,7 +101,7 @@ button {
     padding: 8px 16px;
     font-size: 14px;
     font-weight: 500;
-    border-radius: 6px;
+    border-radius: 0px;
     border: 1px solid transparent;
     cursor: pointer;
     transition: background-color 0.15s ease;
