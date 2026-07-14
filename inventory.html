@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management</title>
+    <link rel="stylesheet" href="inventory.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h2>Inventory Interface</h2>
+            <a href="/login.html"><button class="danger-btn">Logout</button></a>
+        </div>
+
+        <div class="form-section">
+            <form id="inventoryForm">
+                <input type="hidden" id="editIndex"> 
+                <input type="text" id="itemCode" placeholder="Item Code (e.g. ITM-01)" required>
+                <input type="text" id="itemDesc" placeholder="Description" required>
+                <input type="number" id="itemQty" placeholder="Qty" required>
+                <input type="number" id="itemPrice" placeholder="Price" step="1" required>
+                <button type="submit" id="submitBtn">Add to List</button>
+            </form>
+        </div>
+
+        <div class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Item Code</th>
+                        <th>Description</th>
+                        <th>Quantity</th>
+                        <th>Price (Rs)</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="inventoryBody">
+                    </tbody>
+            </table>
+        </div>
+
+        <div class="footer">
+            <button class="success-btn" onclick="updateDatabase()">Update Database</button>
+        </div>
+    </div>
+
+    <script src="inventory.js"></script>
+</body>
+</html>

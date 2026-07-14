@@ -1,0 +1,9 @@
+# Dependency folders (never track these, they are too large)
+node_modules/
+
+# Local configuration environment secrets (contains private passwords)
+.env
+
+# OS generated files
+.DS_Store
+Thumbs.db

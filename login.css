@@ -1,0 +1,55 @@
+body {
+    margin: 0;                   
+    height: 100vh;               
+    display: flex;               
+    justify-content: center;     
+    align-items: center;         
+    background-color: #f3f4f6;   
+    font-family: sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 0;
+    margin-right: 1%;               /* Ensures the top spacing looks even */
+}
+
+form {
+    width: 100%;                 /* Ensures it scales down on small screens */
+    max-width: 300px;
+    /* margin: 50px auto; <--- REMOVED: Flexbox handles this now */
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;      /* <--- ADDED: Keeps inputs from overflowing */
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
